@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #142F65;
+  --color-primary-hover: #1e4594;
+  --color-light: #F8FAFC;
+  --color-white: #FFFFFF;
+  --color-light-blue: #CFE2F3;
+  --color-secondary: #94A3B8;
+  --color-accent: #FF3B30;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-white);
+}
+
+#how-it-works,
+#demo,
+#for-whom,
+#security,
+#benefits,
+#faq {
+  scroll-margin-top: 96px;
+}

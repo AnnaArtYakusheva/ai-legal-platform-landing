@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="72" viewBox="0 0 360 72" role="img" aria-labelledby="title desc">
+  <title id="title">AI Legal Platform</title>
+  <desc id="desc">AI Legal Platform horizontal logo with scales of justice.</desc>
+
+  <!-- Icon -->
+  <rect x="4" y="4" width="64" height="64" rx="13" fill="#142F65"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 18v31"/>
+    <path d="M29 54h14"/>
+    <path d="M32.5 49h7"/>
+    <path d="M22 26h28"/>
+    <path d="M36 21.5V26"/>
+    <path d="M24.5 26 19 39"/>
+    <path d="M24.5 26 30 39"/>
+    <path d="M47.5 26 42 39"/>
+    <path d="M47.5 26 53 39"/>
+    <path d="M17.5 39h13a6.5 6.5 0 0 1-13 0Z"/>
+    <path d="M41.5 39h13a6.5 6.5 0 0 1-13 0Z"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="88" y="44"
+        fill="#142F65"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="25"
+        font-weight="600"
+        letter-spacing="-0.4">AI Legal Platform</text>
+</svg>
