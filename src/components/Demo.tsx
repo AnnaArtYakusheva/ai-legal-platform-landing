@@ -2,12 +2,10 @@ import React, { useState } from 'react';
 import { Container } from './ui/Container';
 import { Play } from 'lucide-react';
 
-const demoVideoSrc = '';
+const demoVideoSrc = '/video/ai-legal-platform-demo.mp4';
 
 export function Demo() {
   const [isVideoActive, setIsVideoActive] = useState(false);
-  const [showUnavailableMessage, setShowUnavailableMessage] = useState(false);
-  const hasDemoVideo = demoVideoSrc.length > 0;
 
   return (
     <section id="demo" className="py-24 bg-white">
@@ -25,11 +23,12 @@ export function Demo() {
         </div>
 
         <div className="relative aspect-video max-w-5xl mx-auto rounded-2xl overflow-hidden border border-slate-200 shadow-xl bg-slate-900 group">
-          {hasDemoVideo && isVideoActive ? (
+          {isVideoActive ? (
             <video
               className="w-full h-full object-cover"
               controls
               preload="metadata"
+              playsInline
               src={demoVideoSrc}
             >
               Видео недоступно.
@@ -39,22 +38,13 @@ export function Demo() {
               <button
                 type="button"
                 className="focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-slate-900 rounded-full"
-                aria-label={hasDemoVideo ? 'Воспроизвести демонстрационное видео' : 'Демонстрационное видео готовится'}
-                onClick={() => {
-                  if (hasDemoVideo) {
-                    setIsVideoActive(true);
-                    return;
-                  }
-                  setShowUnavailableMessage(true);
-                }}
+                aria-label="Воспроизвести демонстрацию AI Legal Platform"
+                onClick={() => setIsVideoActive(true)}
               >
               <div className="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-105 transition-transform">
                 <Play size={32} className="ml-2" fill="currentColor" aria-hidden="true" />
               </div>
               </button>
-              <div className="absolute bottom-6 left-6 text-white/70 text-sm font-medium">
-                {showUnavailableMessage ? 'Демонстрационное видео готовится' : 'Review Workspace Preview'}
-              </div>
             </div>
           )}
         </div>
